@@ -41,5 +41,21 @@ func main() {
 		}
 	}
 
-	fmt.Printf("Data diterima: %s, %.1f kg, %.1f cm\n", nama, berat, tinggiCm)
+	// Rumus IMT
+	tinggiM := tinggiCm / 100
+	imt := berat / (tinggiM * tinggiM)
+
+	// Menentukan kategori
+	var kategori string
+	if imt < 18.5 {
+		kategori = "Kurus"
+	} else if imt < 25 {
+		kategori = "Normal"
+	} else if imt < 30 {
+		kategori = "Kelebihan berat badan"
+	} else {
+		kategori = "Obesitas"
+	}
+
+	fmt.Printf("Halo %s, IMT kamu %.1f (%s)\n", nama, imt, kategori)
 }
