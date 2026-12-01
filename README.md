@@ -28,33 +28,7 @@ Program terminal sederhana untuk menghitung *Indeks Massa Tubuh (IMT)* dan menen
 - Library: hanya `fmt` (bawaan Go)
 
 ## Flowchart
-```mermaid
-flowchart TD
-    A(["Mulai"]) --> B[/"Input nama"/]
-    B --> C[/"Input berat (kg)"/]
-    C --> D{"Berat valid dan lebih dari 0?"}
-    D -- "Tidak" --> E["Tampilkan error"]
-    E --> C
-    D -- "Ya" --> F[/"Input tinggi (cm)"/]
-    F --> G{"Tinggi valid dan lebih dari 0?"}
-    G -- "Tidak" --> H["Tampilkan error"]
-    H --> F
-    G -- "Ya" --> I["Hitung IMT"]
-    I --> J{"IMT kurang dari 18.5?"}
-    J -- "Ya" --> K["Kurus"]
-    J -- "Tidak" --> L{"IMT kurang dari 25?"}
-    L -- "Ya" --> M["Normal"]
-    L -- "Tidak" --> N{"IMT kurang dari 30?"}
-    N -- "Ya" --> O["Kelebihan berat badan"]
-    N -- "Tidak" --> P["Obesitas"]
-    K --> Q[/"Tampilkan hasil"/]
-    M --> Q
-    O --> Q
-    P --> Q
-    Q --> R{"Hitung lagi? (y atau t)"}
-    R -- "y" --> C
-    R -- "t" --> S(["Selesai"])
-```
+![Flowchart Program Kalkulator IMT](flowchart.png)
 
 ## Cara Menjalankan
 1. Pastikan Go sudah terinstal
