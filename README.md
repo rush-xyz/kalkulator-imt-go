@@ -59,7 +59,3 @@ Hitung lagi? (y/t): t
 
 Terima kasih telah menggunakan program ini!
 ```
-
-## Anggota Kelompok
-- Arka Haufal Jovlen (103032600085)
-- Zufar Fadhlullah Rafif (103032600146)
